@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-04-03T18:18:52.535498",
+  "total_urls": 3,
+  "successful": 3,
+  "results": [
+    {
+      "url": "https://ai.pydantic.dev/",
+      "success": true,
+      "length": 38365
+    },
+    {
+      "url": "https://ai.pydantic.dev/AGENTS/",
+      "success": true,
+      "length": 20662
+    },
+    {
+      "url": "https://ai.pydantic.dev/CLAUDE/",
+      "success": true,
+      "length": 20662
+    }
+  ]
+}

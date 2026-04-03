@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-04-03T18:19:13.256861",
+  "total_urls": 6,
+  "successful": 6,
+  "results": [
+    {
+      "url": "https://ai.pydantic.dev/",
+      "success": true,
+      "length": 38365
+    },
+    {
+      "url": "https://ai.pydantic.dev/AGENTS/",
+      "success": true,
+      "length": 20662
+    },
+    {
+      "url": "https://ai.pydantic.dev/CLAUDE/",
+      "success": true,
+      "length": 20662
+    },
+    {
+      "url": "https://ai.pydantic.dev/a2a/",
+      "success": true,
+      "length": 21713
+    },
+    {
+      "url": "https://ai.pydantic.dev/agent-spec/",
+      "success": true,
+      "length": 24678
+    },
+    {
+      "url": "https://ai.pydantic.dev/agent/",
+      "success": true,
+      "length": 105606
+    }
+  ]
+}
